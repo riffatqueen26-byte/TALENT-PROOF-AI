@@ -6,7 +6,7 @@
 import {
     SUPABASE_URL,
     SUPABASE_PUBLISHABLE_KEY
-} from "js/config.js";
+} from "./config.js";
 
 
 // ==========================================

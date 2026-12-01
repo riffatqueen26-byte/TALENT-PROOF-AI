@@ -2,7 +2,7 @@
 import {
     SUPABASE_URL,
     SUPABASE_PUBLISHABLE_KEY
-} from "js/config.js";
+} from "./config.js";
 
 const userName = document.getElementById("userName");
 const logoutBtn = document.getElementById("logoutBtn");
